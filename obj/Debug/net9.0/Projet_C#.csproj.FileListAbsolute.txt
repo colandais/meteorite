@@ -1,0 +1,14 @@
+H:\Projet_C#\bin\Debug\net9.0\Projet_C#.exe
+H:\Projet_C#\bin\Debug\net9.0\Projet_C#.deps.json
+H:\Projet_C#\bin\Debug\net9.0\Projet_C#.runtimeconfig.json
+H:\Projet_C#\bin\Debug\net9.0\Projet_C#.dll
+H:\Projet_C#\bin\Debug\net9.0\Projet_C#.pdb
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.GeneratedMSBuildEditorConfig.editorconfig
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.AssemblyInfoInputs.cache
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.AssemblyInfo.cs
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.csproj.CoreCompileInputs.cache
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.dll
+H:\Projet_C#\obj\Debug\net9.0\refint\Projet_C#.dll
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.pdb
+H:\Projet_C#\obj\Debug\net9.0\Projet_C#.genruntimeconfig.cache
+H:\Projet_C#\obj\Debug\net9.0\ref\Projet_C#.dll
